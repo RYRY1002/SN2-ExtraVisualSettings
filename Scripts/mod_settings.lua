@@ -25,7 +25,7 @@ return {
       description="Artifically scale the motion blur length. 1.0 = No change, 0.5 = Half as long, 2.0 = Twice as long.",
       type="slider", default=1.0, min=0.0, max=5.0, step=0.01, format="float" },
     { key="HDREnable", title="Enable HDR",
-      description="Enable or disable HDR output. Does not require a restart. This will have no effect unless HDR is enabled in Window's display settings.",
+      description="Enable or disable HDR output. Does not require a restart. This will have no effect unless HDR is enabled in Windows' display settings.",
       type="toggle", default=false },
     { key="HDRMaxLuminance", title="HDR Max Luminance",
       description="Maximum display output, in nits (cd/m^2). If you don't know how bright your display is, go to Windows Settings -> System -> Display -> Advanced display and look for peak brightness. You can use the arrow keys while in the main menu to finely adjust this setting.",
